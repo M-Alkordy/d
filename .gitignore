@@ -1,0 +1,13 @@
+/vendor/
+./vendor/
+/images/
+./images/
+/nodejs/
+./nodejs/
+/tikmool_dashboard/
+./tikmool_dashboard/
+./test/
+/test/
+/backups/
+./backups/
+/includes/conf.php

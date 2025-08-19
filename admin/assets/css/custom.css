@@ -1,0 +1,8 @@
+.padding-10 {
+    padding: 10px;
+}
+
+.sidebar-content {
+    max-height: calc(100vh - 100px); /* Adjust the 100px to fit your header/footer height */
+    overflow-y: auto;
+}

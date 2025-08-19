@@ -1,0 +1,13 @@
+deploy_production:
+  stage: deploy
+  before_script:
+    - git config --global --add safe.directory /var/www/dashboard
+  script:
+    - echo "Deploying dashboard update..."
+    - cd /var/www/dashboard
+    - git reset --hard
+    - git pull origin main
+    - composer install --no-dev --optimize-autoloader
+    - sudo chown -R www-data:www-data /var/www/dashboard
+  tags:
+    - dashboard-deploy

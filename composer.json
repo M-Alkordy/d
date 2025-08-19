@@ -1,0 +1,14 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "^3.5",
+        "mongodb/mongodb": "*",
+        "firebase/php-jwt": "^6.10",
+        "kreait/firebase-php": "^5.26",
+        "google/auth": "^1.42"
+    },
+    "config": {
+        "platform": {
+            "php": "8.3.23"
+        }
+    }
+}
